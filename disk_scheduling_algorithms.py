@@ -1,7 +1,3 @@
-# Disk Scheduling Algorithms Backend
-# Supports FCFS, SSTF, SCAN, CSCAN, LOOK, CLOOK
-# SCAN & LOOK support direction (left / right)
-
 def fcfs(requests, head):
     sequence = [head]
     total = 0

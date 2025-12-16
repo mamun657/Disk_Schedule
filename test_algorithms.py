@@ -68,11 +68,7 @@ def run_tests():
     # Since we remove duplicates, treat as [50, 100]
     expected_dup_movement_fcfs = abs(50-50) + abs(100-50) = 0 + 50 = 50
     expected_dup_sequence_fcfs = [50, 50, 100]  # But since set, [50,100], wait no, in FCFS we don't remove, but in my code for SCAN etc. we do, but for FCFS I didn't.
-    # In FCFS, I didn't remove duplicates, so sequence = [50,50,100], movement = 0 + 50 = 50
-    # But to simplify, perhaps adjust. For consistency, I'll test with unique.
-    # For SSTF, SCAN etc., they remove duplicates.
-    # For FCFS, keep as is.
-    # To make it simple, test with unique for all.
+   
 
     # Head at 0
     requests_0 = [10, 20]
